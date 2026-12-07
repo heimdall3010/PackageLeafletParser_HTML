@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+
+html/*
+json/*
+
+!html/example.html
+!json/example.json
+
+!.gitkeep
